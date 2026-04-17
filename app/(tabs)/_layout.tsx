@@ -36,7 +36,7 @@ const TabIcon = ({focused, icon}: TabIconProps) => {
                 tabBarShowLabel: false,
                 tabBarStyle: {
                     position: 'absolute',
-                    bottom: Math.max(insets.bottom, TabBar.horizontalInset),
+                    bottom: Math.max(insets.bottom, TabBar.bottomInset ?? 12),
                     height: TabBar.height,
                     marginHorizontal: TabBar.horizontalInset,
                     borderRadius: TabBar.radius,
