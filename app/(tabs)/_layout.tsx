@@ -45,7 +45,7 @@ const TabIcon = ({focused, icon}: TabIconProps) => {
                     elevation: 0,
                 },
                 tabBarItemStyle: {
-                    paddingVertical: TabBar.height / 2 - TabBar.iconFrame / 1.6
+                    paddingVertical: Math.max(0, TabBar.height / 2 - TabBar.iconFrame / 1.6),
                 },
                 tabBarIconStyle: {
                     width: TabBar.iconFrame,
